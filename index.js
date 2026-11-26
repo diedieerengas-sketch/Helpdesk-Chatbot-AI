@@ -20,7 +20,7 @@ const ai = new GoogleGenAI({
 });
 
 // Gunakan model yang sudah dipastikan tersedia
-const GEMINI_MODEL = 'gemini-2.5-flash';
+const GEMINI_MODEL = 'gemini-3.8-flash';
 
 const sleep = (ms) =>
   new Promise(resolve => setTimeout(resolve, ms));
